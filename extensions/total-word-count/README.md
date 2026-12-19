@@ -12,11 +12,11 @@ The Total Word Count extension for Mirage Editor scans your workspace asynchrono
 - Reads from currently open editor tabs to ensure unsaved changes are included in the count.
 
 ## Commands
-- **Count Total Words** (`count-total-words`): Initiates a complete scan of all countable files in your vault and displays the progress banner.
+- **Count Total Words** (`count-total-words`): Initiates a complete scan of all countable files in your workspace and displays the progress banner.
 
 ## Usage
-1. Open your vault in Mirage Editor.
-2. Run the **Count Total Words** command from the command palette or menu.
+1. Open your workspace in Mirage Editor.
+2. Run the **Count Total Words** command from the command palette.
 3. Monitor the progress overlay in the top right corner.
 4. Once complete, view the final word and note statistics in the banner.
 
