@@ -1,7 +1,7 @@
 # Total Word Count
 
 ## Overview
-The Total Word Count extension for Mirage Editor scans your entire workspace asynchronously to calculate the exact word count across your notes. It features a non-blocking background scanning engine and a real-time visual progress overlay banner.
+The Total Word Count extension for Mirage Editor scans your workspace asynchronously to calculate the exact word count across your notes. It features a non-blocking background scanning engine and a real-time visual progress overlay banner.
 
 ## Features
 - Asynchronous workspace scanning that yields to the main thread to prevent UI freezing.
