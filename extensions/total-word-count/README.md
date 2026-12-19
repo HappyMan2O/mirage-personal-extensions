@@ -10,6 +10,7 @@ The Total Word Count extension for Mirage Editor asynchronously scans your works
 - Automatic ignoring of system and hidden directories (such as .git, .mirage-editor, .trash, and node_modules).
 - Option to exclude YAML frontmatter blocks and task list prefixes from word calculations.
 - Reads from currently open editor tabs to ensure unsaved changes are included in the count.
+- Full support for CJK characters and word punctuation boundaries.
 
 ## Commands
 - **Count Total Words** (`count-total-words`): Initiates a complete scan of all countable files in your workspace and displays the progress banner.
